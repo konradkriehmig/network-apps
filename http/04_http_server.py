@@ -35,7 +35,7 @@ while True:
         		body = data_sent = req.split("\r\n\r\n", 1)[1]
         else:
         	status = "404 Not Found"
-        	body = "404 this page was not found"
+        	body = "404 this page was not found hihi"
 
         # send http response
         response = "HTTP/1.1 " + status + "\r\nContent-Type: text/plain\r\n\r\n" + body
