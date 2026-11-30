@@ -26,7 +26,7 @@ while True:
         print("### client requested the path:", path)
 
         status = "200 OK"
-        if path == "/fuck-off":
+        if path == "/ily-konrad-nothing-is-wrong-with-you":
         	body = "hi"
         elif path == "/sup":
         	if method == "GET":
@@ -35,7 +35,7 @@ while True:
         		body = data_sent = req.split("\r\n\r\n", 1)[1]
         else:
         	status = "404 Not Found"
-        	body = "404 no found you are stupid"
+        	body = "404 this page was not found"
 
         # send http response
         response = "HTTP/1.1 " + status + "\r\nContent-Type: text/plain\r\n\r\n" + body
