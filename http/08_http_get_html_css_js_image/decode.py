@@ -5,5 +5,5 @@ with open("img.txt", "r") as f:
 
 data = base64.b64decode(text)
 
-with open("spider.png", "wb") as f:
+with open("folder/spider.png", "wb") as f:
 	f.write(data)
